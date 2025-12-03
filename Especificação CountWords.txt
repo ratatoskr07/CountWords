@@ -1,0 +1,25 @@
+Especificação CountWords
+O programa CountWords tem como objetivo contar a quantidade de palavras que
+terminam com as palavras ‘s’ e/ou ‘r’ em uma string. Para isso, percorrer cada caractere da
+entrada, verificando se o caractere anterior é uma letra e se atende ao critério definido,
+incrementando um contador quando a condição é satisfeita. 
+
+Código Fonte:
+package cw;
+
+public class CountWords {
+
+    public int count(String str) {
+        int words = 0;
+        char last = ' ';
+        for (int i = 0; i < str.length(); i++) {
+            if (!Character.isLetter(str.charAt(i)) && (last == 's' || last == 'r')) {
+                words++;
+            }
+            last = str.charAt(i);
+        }
+        if (last == 'r' || last == 's')
+            words++;
+        return words;
+    }
+}

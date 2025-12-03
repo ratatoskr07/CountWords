@@ -1,0 +1,1 @@
+Código-fonte e testes para resumo expandido sobre inteligência artificial pela UNIASSELVI.
